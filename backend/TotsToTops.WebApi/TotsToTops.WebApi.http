@@ -1,0 +1,6 @@
+@TotsToTops.WebApi_HostAddress = http://localhost:5094
+
+GET {{TotsToTops.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

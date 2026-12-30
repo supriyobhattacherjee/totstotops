@@ -1,0 +1,7 @@
+@if (errors.notice(); as notice) {
+  <div class="global-error" role="alert">
+    <span><strong>{{ notice.title }}</strong> {{ notice.detail }}</span>
+    <button type="button" aria-label="Dismiss error" (click)="errors.clear()">×</button>
+  </div>
+}
+<router-outlet />
